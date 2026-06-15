@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Drop Zone Arena</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <p class="eyebrow">Browser battle arena</p>
+        <h1>Drop Zone Arena</h1>
+        <p>
+          A lightweight, original top-down survival shooter inspired by battle-royale loops:
+          loot, dodge the shrinking safe zone, and outlast enemy drones.
+        </p>
+        <div class="controls">
+          <span>Move: <strong>WASD / Arrow Keys</strong></span>
+          <span>Aim: <strong>Mouse</strong></span>
+          <span>Shoot: <strong>Click / Space</strong></span>
+          <span>Restart: <strong>R</strong></span>
+        </div>
+      </section>
+
+      <section class="game-card">
+        <canvas id="game" width="960" height="600" aria-label="Drop Zone Arena game canvas"></canvas>
+        <div class="hud" aria-live="polite">
+          <div><span>Health</span><strong id="health">100</strong></div>
+          <div><span>Ammo</span><strong id="ammo">30</strong></div>
+          <div><span>Enemies</span><strong id="enemies">0</strong></div>
+          <div><span>Zone</span><strong id="zone">100%</strong></div>
+          <div><span>Score</span><strong id="score">0</strong></div>
+        </div>
+        <div id="overlay" class="overlay">
+          <h2>Drop in!</h2>
+          <p>Collect blue ammo crates and green med kits. Stay inside the electric zone.</p>
+          <button id="start">Start Match</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
